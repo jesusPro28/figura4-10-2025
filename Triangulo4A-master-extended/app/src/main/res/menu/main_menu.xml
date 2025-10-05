@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_triangulo"
+        android:title="Triángulo" />
+    <item
+        android:id="@+id/action_rectangulo"
+        android:title="Rectángulo" />
+    <item
+        android:id="@+id/action_trapecio"
+        android:title="Trapecio" />
+    <item
+        android:id="@+id/action_rombo"
+        android:title="Rombo" />
+</menu>
